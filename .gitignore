@@ -1,0 +1,23 @@
+# Python
+backend/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+backend/dev.db
+
+# Secrets & local certificates
+backend/.env
+certs/server.key
+certs/server.crt
+certs/openssl_san.cnf
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

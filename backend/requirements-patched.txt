@@ -1,0 +1,2 @@
+# Patched Jinja2 version fixing CVE-2024-22195 and CVE-2024-34064
+Jinja2==3.1.5
